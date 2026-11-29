@@ -2,7 +2,7 @@
  "set": "live",
  "cards": 479,
  "mode": "season",
- "asOf": "2026-11-28T17:17:16.747Z",
+ "asOf": "2026-11-29T17:15:16.925Z",
  "source": "dunksandthrees 2027: the expected page as of 2026-11-12 (saved by hand, dtTable.js); games played and game logs from Basketball-Reference",
  "season": 2027,
  "built": 337,
@@ -12,20 +12,20 @@
   "source": "dunksandthrees",
   "asOf": "2026-11-12",
   "savedAt": "2026-11-12T21:30:31.602Z",
-  "daysOld": 16,
+  "daysOld": 17,
   "rows": 531
  },
  "additions": {
   "carded": 131,
   "withheld": []
  },
- "withRealGames": 414,
+ "withRealGames": 416,
  "fullWindows": 0,
  "logs": {
   "countsFrom": "basketball-reference",
   "current": 455,
   "behind": 0,
-  "fetched": 216,
+  "fetched": 101,
   "failed": [],
   "unmatched": [
    "Jayden Quaintance",
@@ -65,8 +65,8 @@
   {
    "name": "Jabari Walker",
    "team": "PHI",
-   "games": 16,
-   "mpg": 15
+   "games": 17,
+   "mpg": 15.5
   },
   {
    "name": "Carter Bryant",
@@ -107,8 +107,8 @@
   {
    "name": "Alex Morales",
    "team": "ORL",
-   "games": 10,
-   "mpg": 10.6
+   "games": 11,
+   "mpg": 10
   },
   {
    "name": "Trayce Jackson-Davis",
@@ -173,8 +173,14 @@
   {
    "name": "Brooks Barnhizer",
    "team": "OKC",
-   "games": 11,
-   "mpg": 6.8
+   "games": 12,
+   "mpg": 6.3
+  },
+  {
+   "name": "Isaiah Crawford",
+   "team": "HOU",
+   "games": 13,
+   "mpg": 5.4
   },
   {
    "name": "Malevy Leons",
@@ -183,10 +189,10 @@
    "mpg": 5.5
   },
   {
-   "name": "Isaiah Crawford",
-   "team": "HOU",
-   "games": 12,
-   "mpg": 5.4
+   "name": "Grant Nelson",
+   "team": "BRK",
+   "games": 4,
+   "mpg": 15.5
   },
   {
    "name": "Yanic Konan Niederhäuser",
@@ -219,22 +225,16 @@
    "mpg": 4.8
   },
   {
+   "name": "Jae'Sean Tate",
+   "team": "HOU",
+   "games": 11,
+   "mpg": 3.9
+  },
+  {
    "name": "AJ Johnson",
    "team": "NOP",
    "games": 7,
    "mpg": 6.1
-  },
-  {
-   "name": "Grant Nelson",
-   "team": "BRK",
-   "games": 3,
-   "mpg": 14
-  },
-  {
-   "name": "Jae'Sean Tate",
-   "team": "HOU",
-   "games": 10,
-   "mpg": 3.8
   },
   {
    "name": "Duop Reath",

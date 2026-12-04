@@ -2,7 +2,7 @@
  "set": "live",
  "cards": 479,
  "mode": "season",
- "asOf": "2026-12-03T10:46:47.951Z",
+ "asOf": "2026-12-04T17:31:10.662Z",
  "source": "dunksandthrees 2027: the expected page as of 2026-11-12 (saved by hand, dtTable.js); games played and game logs from Basketball-Reference",
  "season": 2027,
  "built": 337,
@@ -12,24 +12,23 @@
   "source": "dunksandthrees",
   "asOf": "2026-11-12",
   "savedAt": "2026-11-12T21:30:31.602Z",
-  "daysOld": 21,
+  "daysOld": 22,
   "rows": 531
  },
  "additions": {
   "carded": 131,
   "withheld": []
  },
- "withRealGames": 417,
+ "withRealGames": 418,
  "fullWindows": 0,
  "logs": {
   "countsFrom": "basketball-reference",
-  "current": 380,
-  "behind": 76,
-  "fetched": 220,
+  "current": 457,
+  "behind": 0,
+  "fetched": 127,
   "failed": [],
   "unmatched": [
    "Jayden Quaintance",
-   "Khalifa Diop",
    "Tyler Bilodeau",
    "Izaiyah Nelson",
    "Henri Veesaar",
@@ -88,8 +87,8 @@
   {
    "name": "Myron Gardner",
    "team": "MIA",
-   "games": 14,
-   "mpg": 9.9
+   "games": 15,
+   "mpg": 10.1
   },
   {
    "name": "Trayce Jackson-Davis",
@@ -104,16 +103,16 @@
    "mpg": 8.6
   },
   {
+   "name": "Jayson Kent",
+   "team": "POR",
+   "games": 11,
+   "mpg": 11.7
+  },
+  {
    "name": "Mohamed Diawara",
    "team": "NYK",
    "games": 12,
    "mpg": 10.6
-  },
-  {
-   "name": "Jayson Kent",
-   "team": "POR",
-   "games": 10,
-   "mpg": 12.3
   },
   {
    "name": "Alex Morales",
@@ -152,6 +151,12 @@
    "mpg": 15.3
   },
   {
+   "name": "Chris Youngblood",
+   "team": "POR",
+   "games": 7,
+   "mpg": 12.6
+  },
+  {
    "name": "Norchad Omier",
    "team": "CLE",
    "games": 7,
@@ -174,12 +179,6 @@
    "team": "CHO",
    "games": 10,
    "mpg": 8
-  },
-  {
-   "name": "Chris Youngblood",
-   "team": "POR",
-   "games": 6,
-   "mpg": 13.3
   },
   {
    "name": "Isaiah Crawford",
@@ -254,6 +253,12 @@
    "mpg": 6.1
   },
   {
+   "name": "Cam Thomas",
+   "team": "UTA",
+   "games": 2,
+   "mpg": 18
+  },
+  {
    "name": "Duop Reath",
    "team": "PHO",
    "games": 7,
@@ -288,12 +293,6 @@
    "team": "LAL",
    "games": 7,
    "mpg": 2.7
-  },
-  {
-   "name": "Cam Thomas",
-   "team": "UTA",
-   "games": 1,
-   "mpg": 16
   },
   {
    "name": "DaRon Holmes",
@@ -354,6 +353,12 @@
    "team": "MIA",
    "games": 2,
    "mpg": 2
+  },
+  {
+   "name": "Zack Austin",
+   "team": "CLE",
+   "games": 1,
+   "mpg": 3
   },
   {
    "name": "Johni Broome",

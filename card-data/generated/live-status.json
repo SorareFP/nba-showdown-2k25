@@ -2,7 +2,7 @@
  "set": "live",
  "cards": 479,
  "mode": "season",
- "asOf": "2026-12-04T17:31:10.662Z",
+ "asOf": "2026-12-05T17:34:59.700Z",
  "source": "dunksandthrees 2027: the expected page as of 2026-11-12 (saved by hand, dtTable.js); games played and game logs from Basketball-Reference",
  "season": 2027,
  "built": 337,
@@ -12,7 +12,7 @@
   "source": "dunksandthrees",
   "asOf": "2026-11-12",
   "savedAt": "2026-11-12T21:30:31.602Z",
-  "daysOld": 22,
+  "daysOld": 23,
   "rows": 531
  },
  "additions": {
@@ -25,7 +25,7 @@
   "countsFrom": "basketball-reference",
   "current": 457,
   "behind": 0,
-  "fetched": 127,
+  "fetched": 36,
   "failed": [],
   "unmatched": [
    "Jayden Quaintance",
@@ -63,13 +63,13 @@
   {
    "name": "Jabari Walker",
    "team": "PHI",
-   "games": 19,
-   "mpg": 15.6
+   "games": 20,
+   "mpg": 15.5
   },
   {
    "name": "Carter Bryant",
    "team": "SAS",
-   "games": 22,
+   "games": 23,
    "mpg": 13.2
   },
   {

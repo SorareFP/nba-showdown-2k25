@@ -2,7 +2,7 @@
  "set": "live",
  "cards": 479,
  "mode": "season",
- "asOf": "2026-12-05T17:34:59.700Z",
+ "asOf": "2026-12-06T17:31:42.453Z",
  "source": "dunksandthrees 2027: the expected page as of 2026-11-12 (saved by hand, dtTable.js); games played and game logs from Basketball-Reference",
  "season": 2027,
  "built": 337,
@@ -12,7 +12,7 @@
   "source": "dunksandthrees",
   "asOf": "2026-11-12",
   "savedAt": "2026-11-12T21:30:31.602Z",
-  "daysOld": 23,
+  "daysOld": 24,
   "rows": 531
  },
  "additions": {
@@ -25,7 +25,7 @@
   "countsFrom": "basketball-reference",
   "current": 457,
   "behind": 0,
-  "fetched": 36,
+  "fetched": 41,
   "failed": [],
   "unmatched": [
    "Jayden Quaintance",
@@ -91,22 +91,22 @@
    "mpg": 10.1
   },
   {
-   "name": "Trayce Jackson-Davis",
-   "team": "TOR",
-   "games": 15,
-   "mpg": 8.7
+   "name": "Jayson Kent",
+   "team": "POR",
+   "games": 12,
+   "mpg": 11.4
   },
   {
    "name": "Branden Carlson",
    "team": "POR",
-   "games": 15,
-   "mpg": 8.6
+   "games": 16,
+   "mpg": 8.2
   },
   {
-   "name": "Jayson Kent",
-   "team": "POR",
-   "games": 11,
-   "mpg": 11.7
+   "name": "Trayce Jackson-Davis",
+   "team": "TOR",
+   "games": 15,
+   "mpg": 8.7
   },
   {
    "name": "Mohamed Diawara",
@@ -129,14 +129,20 @@
   {
    "name": "Ron Harper Jr.",
    "team": "BOS",
-   "games": 13,
-   "mpg": 7.9
+   "games": 14,
+   "mpg": 7.4
   },
   {
    "name": "Chaz Lanier",
    "team": "DET",
-   "games": 10,
-   "mpg": 9.9
+   "games": 11,
+   "mpg": 9.2
+  },
+  {
+   "name": "Chris Youngblood",
+   "team": "POR",
+   "games": 8,
+   "mpg": 12
   },
   {
    "name": "Yang Hansen",
@@ -149,12 +155,6 @@
    "team": "BRK",
    "games": 6,
    "mpg": 15.3
-  },
-  {
-   "name": "Chris Youngblood",
-   "team": "POR",
-   "games": 7,
-   "mpg": 12.6
   },
   {
    "name": "Norchad Omier",
@@ -207,14 +207,20 @@
   {
    "name": "Tolu Smith",
    "team": "DET",
-   "games": 11,
-   "mpg": 5.2
+   "games": 12,
+   "mpg": 5.1
   },
   {
    "name": "Adou Thiero",
    "team": "LAL",
    "games": 7,
    "mpg": 8
+  },
+  {
+   "name": "Lawson Lovering",
+   "team": "2TM",
+   "games": 7,
+   "mpg": 7.9
   },
   {
    "name": "Riley Minix",
@@ -227,12 +233,6 @@
    "team": "ATL",
    "games": 5,
    "mpg": 11
-  },
-  {
-   "name": "Lawson Lovering",
-   "team": "2TM",
-   "games": 6,
-   "mpg": 9
   },
   {
    "name": "Cam Christie",
@@ -279,8 +279,8 @@
   {
    "name": "John Tonje",
    "team": "POR",
-   "games": 5,
-   "mpg": 4.4
+   "games": 6,
+   "mpg": 4.2
   },
   {
    "name": "David Jones García",

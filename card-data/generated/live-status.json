@@ -2,7 +2,7 @@
  "set": "live",
  "cards": 479,
  "mode": "season",
- "asOf": "2026-12-07T22:13:35.134Z",
+ "asOf": "2026-12-08T21:00:08.680Z",
  "source": "dunksandthrees 2027: the expected page as of 2026-11-12 (saved by hand, dtTable.js); games played and game logs from Basketball-Reference",
  "season": 2027,
  "built": 337,
@@ -12,7 +12,7 @@
   "source": "dunksandthrees",
   "asOf": "2026-11-12",
   "savedAt": "2026-11-12T21:30:31.602Z",
-  "daysOld": 25,
+  "daysOld": 26,
   "rows": 531
  },
  "additions": {
@@ -23,13 +23,12 @@
  "fullWindows": 0,
  "logs": {
   "countsFrom": "basketball-reference",
-  "current": 458,
+  "current": 459,
   "behind": 0,
-  "fetched": 145,
+  "fetched": 89,
   "failed": [],
   "unmatched": [
    "Jayden Quaintance",
-   "Tyler Bilodeau",
    "Izaiyah Nelson",
    "Henri Veesaar",
    "Ugonna Onyenso",
@@ -56,7 +55,7 @@
   {
    "name": "Charles Bassey",
    "team": "GSW",
-   "games": 19,
+   "games": 20,
    "mpg": 17.1
   },
   {
@@ -74,8 +73,8 @@
   {
    "name": "Alijah Martin",
    "team": "TOR",
-   "games": 19,
-   "mpg": 12.6
+   "games": 20,
+   "mpg": 13
   },
   {
    "name": "Jordan McLaughlin",
@@ -86,8 +85,8 @@
   {
    "name": "Myron Gardner",
    "team": "MIA",
-   "games": 15,
-   "mpg": 10.1
+   "games": 16,
+   "mpg": 10.5
   },
   {
    "name": "Mohamed Diawara",
@@ -120,6 +119,12 @@
    "mpg": 10
   },
   {
+   "name": "Grant Nelson",
+   "team": "BRK",
+   "games": 7,
+   "mpg": 15.1
+  },
+  {
    "name": "Pacôme Dadiet",
    "team": "NYK",
    "games": 10,
@@ -148,12 +153,6 @@
    "team": "POR",
    "games": 11,
    "mpg": 8.4
-  },
-  {
-   "name": "Grant Nelson",
-   "team": "BRK",
-   "games": 6,
-   "mpg": 15.3
   },
   {
    "name": "Norchad Omier",

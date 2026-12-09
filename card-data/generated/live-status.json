@@ -2,7 +2,7 @@
  "set": "live",
  "cards": 479,
  "mode": "season",
- "asOf": "2026-12-08T21:00:08.680Z",
+ "asOf": "2026-12-09T23:45:52.026Z",
  "source": "dunksandthrees 2027: the expected page as of 2026-11-12 (saved by hand, dtTable.js); games played and game logs from Basketball-Reference",
  "season": 2027,
  "built": 337,
@@ -12,7 +12,7 @@
   "source": "dunksandthrees",
   "asOf": "2026-11-12",
   "savedAt": "2026-11-12T21:30:31.602Z",
-  "daysOld": 26,
+  "daysOld": 27,
   "rows": 531
  },
  "additions": {
@@ -25,7 +25,7 @@
   "countsFrom": "basketball-reference",
   "current": 459,
   "behind": 0,
-  "fetched": 89,
+  "fetched": 39,
   "failed": [],
   "unmatched": [
    "Jayden Quaintance",
@@ -59,16 +59,16 @@
    "mpg": 17.1
   },
   {
+   "name": "Carter Bryant",
+   "team": "SAS",
+   "games": 24,
+   "mpg": 13.4
+  },
+  {
    "name": "Jabari Walker",
    "team": "PHI",
    "games": 20,
    "mpg": 15.5
-  },
-  {
-   "name": "Carter Bryant",
-   "team": "SAS",
-   "games": 23,
-   "mpg": 13.2
   },
   {
    "name": "Alijah Martin",
@@ -79,7 +79,7 @@
   {
    "name": "Jordan McLaughlin",
    "team": "SAS",
-   "games": 16,
+   "games": 17,
    "mpg": 10.6
   },
   {
@@ -289,8 +289,8 @@
   {
    "name": "David Jones García",
    "team": "SAS",
-   "games": 6,
-   "mpg": 3.3
+   "games": 7,
+   "mpg": 3
   },
   {
    "name": "Bronny James",

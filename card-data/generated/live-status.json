@@ -2,7 +2,7 @@
  "set": "live",
  "cards": 479,
  "mode": "season",
- "asOf": "2026-12-12T01:59:18.874Z",
+ "asOf": "2026-12-13T00:42:35.112Z",
  "source": "dunksandthrees 2027: the expected page as of 2026-11-12 (saved by hand, dtTable.js); games played and game logs from Basketball-Reference",
  "season": 2027,
  "built": 337,
@@ -12,20 +12,20 @@
   "source": "dunksandthrees",
   "asOf": "2026-11-12",
   "savedAt": "2026-11-12T21:30:31.602Z",
-  "daysOld": 30,
+  "daysOld": 31,
   "rows": 531
  },
  "additions": {
   "carded": 131,
   "withheld": []
  },
- "withRealGames": 419,
+ "withRealGames": 420,
  "fullWindows": 0,
  "logs": {
   "countsFrom": "basketball-reference",
-  "current": 419,
-  "behind": 40,
-  "fetched": 220,
+  "current": 459,
+  "behind": 0,
+  "fetched": 40,
   "failed": [],
   "unmatched": [
    "Jayden Quaintance",

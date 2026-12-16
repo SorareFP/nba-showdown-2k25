@@ -2,7 +2,7 @@
  "set": "live",
  "cards": 479,
  "mode": "season",
- "asOf": "2026-12-16T03:59:32.017Z",
+ "asOf": "2026-12-16T19:12:29.249Z",
  "source": "dunksandthrees 2027: the expected page as of 2026-11-12 (saved by hand, dtTable.js); games played and game logs from Basketball-Reference",
  "season": 2027,
  "built": 337,
@@ -23,9 +23,9 @@
  "fullWindows": 0,
  "logs": {
   "countsFrom": "basketball-reference",
-  "current": 457,
-  "behind": 3,
-  "fetched": 220,
+  "current": 460,
+  "behind": 0,
+  "fetched": 38,
   "failed": [],
   "unmatched": [
    "Jayden Quaintance",
@@ -60,8 +60,8 @@
   {
    "name": "Carter Bryant",
    "team": "SAS",
-   "games": 25,
-   "mpg": 14.1
+   "games": 26,
+   "mpg": 14.5
   },
   {
    "name": "Jabari Walker",
@@ -76,28 +76,28 @@
    "mpg": 12.9
   },
   {
+   "name": "Jordan McLaughlin",
+   "team": "SAS",
+   "games": 19,
+   "mpg": 11.1
+  },
+  {
+   "name": "Jayson Kent",
+   "team": "POR",
+   "games": 15,
+   "mpg": 13.1
+  },
+  {
    "name": "Myron Gardner",
    "team": "MIA",
    "games": 18,
    "mpg": 10.9
   },
   {
-   "name": "Jordan McLaughlin",
-   "team": "SAS",
-   "games": 18,
-   "mpg": 10.8
-  },
-  {
    "name": "Mohamed Diawara",
    "team": "NYK",
    "games": 16,
    "mpg": 11.2
-  },
-  {
-   "name": "Jayson Kent",
-   "team": "POR",
-   "games": 14,
-   "mpg": 12.2
   },
   {
    "name": "Grant Nelson",
@@ -108,14 +108,20 @@
   {
    "name": "Branden Carlson",
    "team": "POR",
-   "games": 17,
-   "mpg": 8
+   "games": 18,
+   "mpg": 7.9
   },
   {
    "name": "Ron Harper Jr.",
    "team": "BOS",
    "games": 16,
    "mpg": 8.5
+  },
+  {
+   "name": "Norchad Omier",
+   "team": "CLE",
+   "games": 10,
+   "mpg": 13.3
   },
   {
    "name": "Zyon Pullin",
@@ -136,12 +142,6 @@
    "mpg": 8.7
   },
   {
-   "name": "Norchad Omier",
-   "team": "CLE",
-   "games": 9,
-   "mpg": 13.1
-  },
-  {
    "name": "Chaz Lanier",
    "team": "DET",
    "games": 14,
@@ -154,16 +154,16 @@
    "mpg": 9.5
   },
   {
+   "name": "Chris Youngblood",
+   "team": "POR",
+   "games": 10,
+   "mpg": 11.1
+  },
+  {
    "name": "Pacôme Dadiet",
    "team": "NYK",
    "games": 12,
    "mpg": 9.2
-  },
-  {
-   "name": "Chris Youngblood",
-   "team": "POR",
-   "games": 9,
-   "mpg": 12.2
   },
   {
    "name": "Yang Hansen",
@@ -274,16 +274,16 @@
    "mpg": 4.6
   },
   {
+   "name": "John Tonje",
+   "team": "POR",
+   "games": 8,
+   "mpg": 3.9
+  },
+  {
    "name": "Johni Broome",
    "team": "MIN",
    "games": 4,
    "mpg": 7.8
-  },
-  {
-   "name": "John Tonje",
-   "team": "POR",
-   "games": 7,
-   "mpg": 4.3
   },
   {
    "name": "Tristan Enaruna",

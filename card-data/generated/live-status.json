@@ -2,7 +2,7 @@
  "set": "live",
  "cards": 479,
  "mode": "season",
- "asOf": "2026-12-17T15:28:51.126Z",
+ "asOf": "2026-12-18T15:28:49.047Z",
  "source": "dunksandthrees 2027: the expected page as of 2026-11-12 (saved by hand, dtTable.js); games played and game logs from Basketball-Reference",
  "season": 2027,
  "built": 337,
@@ -12,20 +12,20 @@
   "source": "dunksandthrees",
   "asOf": "2026-11-12",
   "savedAt": "2026-11-12T21:30:31.602Z",
-  "daysOld": 35,
+  "daysOld": 36,
   "rows": 531
  },
  "additions": {
   "carded": 131,
   "withheld": []
  },
- "withRealGames": 422,
+ "withRealGames": 423,
  "fullWindows": 0,
  "logs": {
   "countsFrom": "basketball-reference",
-  "current": 403,
-  "behind": 57,
-  "fetched": 220,
+  "current": 460,
+  "behind": 0,
+  "fetched": 112,
   "failed": [],
   "unmatched": [
    "Jayden Quaintance",
@@ -76,16 +76,16 @@
    "mpg": 13
   },
   {
+   "name": "Jayson Kent",
+   "team": "POR",
+   "games": 16,
+   "mpg": 14.4
+  },
+  {
    "name": "Jordan McLaughlin",
    "team": "SAS",
    "games": 20,
    "mpg": 11.4
-  },
-  {
-   "name": "Jayson Kent",
-   "team": "POR",
-   "games": 15,
-   "mpg": 13.1
   },
   {
    "name": "Myron Gardner",
@@ -156,8 +156,8 @@
   {
    "name": "Chris Youngblood",
    "team": "POR",
-   "games": 10,
-   "mpg": 11.1
+   "games": 11,
+   "mpg": 10.3
   },
   {
    "name": "Pacôme Dadiet",

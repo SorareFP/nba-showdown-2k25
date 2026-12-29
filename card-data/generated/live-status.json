@@ -2,7 +2,7 @@
  "set": "live",
  "cards": 479,
  "mode": "season",
- "asOf": "2026-12-28T19:31:55.482Z",
+ "asOf": "2026-12-29T16:51:51.876Z",
  "source": "dunksandthrees 2027: the expected page as of 2026-11-12 (saved by hand, dtTable.js); games played and game logs from Basketball-Reference",
  "season": 2027,
  "built": 337,
@@ -12,20 +12,20 @@
   "source": "dunksandthrees",
   "asOf": "2026-11-12",
   "savedAt": "2026-11-12T21:30:31.602Z",
-  "daysOld": 46,
+  "daysOld": 47,
   "rows": 531
  },
  "additions": {
   "carded": 131,
   "withheld": []
  },
- "withRealGames": 430,
+ "withRealGames": 431,
  "fullWindows": 0,
  "logs": {
   "countsFrom": "basketball-reference",
-  "current": 379,
-  "behind": 84,
-  "fetched": 220,
+  "current": 463,
+  "behind": 0,
+  "fetched": 155,
   "failed": [],
   "unmatched": [
    "Jayden Quaintance",
@@ -49,22 +49,22 @@
  "opponents": "basketball-reference: 30 teams",
  "uncarded": [
   {
+   "name": "Charles Bassey",
+   "team": "GSW",
+   "games": 31,
+   "mpg": 18.1
+  },
+  {
    "name": "Carter Bryant",
    "team": "SAS",
    "games": 33,
    "mpg": 16.4
   },
   {
-   "name": "Charles Bassey",
-   "team": "GSW",
-   "games": 30,
-   "mpg": 17.7
-  },
-  {
    "name": "Alijah Martin",
    "team": "TOR",
-   "games": 29,
-   "mpg": 13.7
+   "games": 30,
+   "mpg": 13.8
   },
   {
    "name": "Jabari Walker",
@@ -99,8 +99,8 @@
   {
    "name": "Zyon Pullin",
    "team": "MIN",
-   "games": 18,
-   "mpg": 12.1
+   "games": 19,
+   "mpg": 12.4
   },
   {
    "name": "Kevin Porter Jr.",
@@ -199,6 +199,12 @@
    "mpg": 10.3
   },
   {
+   "name": "Malevy Leons",
+   "team": "GSW",
+   "games": 16,
+   "mpg": 7
+  },
+  {
    "name": "Yang Hansen",
    "team": "POR",
    "games": 14,
@@ -215,12 +221,6 @@
    "team": "HOU",
    "games": 20,
    "mpg": 4.8
-  },
-  {
-   "name": "Malevy Leons",
-   "team": "GSW",
-   "games": 15,
-   "mpg": 6
   },
   {
    "name": "Dalton Knecht",
@@ -241,16 +241,16 @@
    "mpg": 7.4
   },
   {
+   "name": "Johni Broome",
+   "team": "MIN",
+   "games": 10,
+   "mpg": 7.6
+  },
+  {
    "name": "Jae'Sean Tate",
    "team": "HOU",
    "games": 18,
    "mpg": 3.7
-  },
-  {
-   "name": "Johni Broome",
-   "team": "MIN",
-   "games": 9,
-   "mpg": 7.1
   },
   {
    "name": "Lawson Lovering",
@@ -327,7 +327,7 @@
   {
    "name": "DaRon Holmes",
    "team": "DEN",
-   "games": 8,
+   "games": 9,
    "mpg": 2.8
   },
   {

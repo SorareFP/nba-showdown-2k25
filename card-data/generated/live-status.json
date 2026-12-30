@@ -2,7 +2,7 @@
  "set": "live",
  "cards": 479,
  "mode": "season",
- "asOf": "2026-12-29T16:51:51.876Z",
+ "asOf": "2026-12-30T16:42:08.027Z",
  "source": "dunksandthrees 2027: the expected page as of 2026-11-12 (saved by hand, dtTable.js); games played and game logs from Basketball-Reference",
  "season": 2027,
  "built": 337,
@@ -12,7 +12,7 @@
   "source": "dunksandthrees",
   "asOf": "2026-11-12",
   "savedAt": "2026-11-12T21:30:31.602Z",
-  "daysOld": 47,
+  "daysOld": 48,
   "rows": 531
  },
  "additions": {
@@ -25,7 +25,7 @@
   "countsFrom": "basketball-reference",
   "current": 463,
   "behind": 0,
-  "fetched": 155,
+  "fetched": 186,
   "failed": [],
   "unmatched": [
    "Jayden Quaintance",
@@ -57,8 +57,8 @@
   {
    "name": "Carter Bryant",
    "team": "SAS",
-   "games": 33,
-   "mpg": 16.4
+   "games": 34,
+   "mpg": 16.5
   },
   {
    "name": "Alijah Martin",
@@ -69,7 +69,7 @@
   {
    "name": "Jabari Walker",
    "team": "PHI",
-   "games": 26,
+   "games": 27,
    "mpg": 14
   },
   {
@@ -81,20 +81,20 @@
   {
    "name": "Jordan McLaughlin",
    "team": "SAS",
-   "games": 24,
-   "mpg": 11.1
-  },
-  {
-   "name": "Grant Nelson",
-   "team": "BRK",
-   "games": 16,
-   "mpg": 15.3
+   "games": 25,
+   "mpg": 11
   },
   {
    "name": "Myron Gardner",
    "team": "MIA",
-   "games": 22,
-   "mpg": 10.9
+   "games": 23,
+   "mpg": 11.5
+  },
+  {
+   "name": "Grant Nelson",
+   "team": "BRK",
+   "games": 17,
+   "mpg": 14.8
   },
   {
    "name": "Zyon Pullin",
@@ -105,8 +105,8 @@
   {
    "name": "Kevin Porter Jr.",
    "team": "ORL",
-   "games": 12,
-   "mpg": 17.7
+   "games": 13,
+   "mpg": 18.1
   },
   {
    "name": "Tolu Smith",
@@ -133,6 +133,12 @@
    "mpg": 9.1
   },
   {
+   "name": "Yanic Konan Niederhäuser",
+   "team": "LAC",
+   "games": 11,
+   "mpg": 14.6
+  },
+  {
    "name": "Pacôme Dadiet",
    "team": "NYK",
    "games": 17,
@@ -151,16 +157,10 @@
    "mpg": 8.6
   },
   {
-   "name": "Yanic Konan Niederhäuser",
-   "team": "LAC",
-   "games": 10,
-   "mpg": 14.5
-  },
-  {
    "name": "Adou Thiero",
    "team": "LAL",
-   "games": 15,
-   "mpg": 9.6
+   "games": 16,
+   "mpg": 9.1
   },
   {
    "name": "Norchad Omier",
@@ -169,22 +169,28 @@
    "mpg": 11.6
   },
   {
+   "name": "Alex Morales",
+   "team": "ORL",
+   "games": 17,
+   "mpg": 7.9
+  },
+  {
    "name": "Trayce Jackson-Davis",
    "team": "TOR",
    "games": 15,
    "mpg": 8.7
   },
   {
-   "name": "Alex Morales",
-   "team": "ORL",
-   "games": 16,
-   "mpg": 8.1
-  },
-  {
    "name": "Brooks Barnhizer",
    "team": "OKC",
-   "games": 20,
-   "mpg": 6
+   "games": 21,
+   "mpg": 5.8
+  },
+  {
+   "name": "Blake Wesley",
+   "team": "2TM",
+   "games": 8,
+   "mpg": 14.8
   },
   {
    "name": "Cam Christie",
@@ -211,16 +217,10 @@
    "mpg": 7.8
   },
   {
-   "name": "Blake Wesley",
-   "team": "2TM",
-   "games": 7,
-   "mpg": 14.9
-  },
-  {
    "name": "Isaiah Crawford",
    "team": "HOU",
-   "games": 20,
-   "mpg": 4.8
+   "games": 21,
+   "mpg": 5.1
   },
   {
    "name": "Dalton Knecht",
@@ -229,16 +229,16 @@
    "mpg": 8.6
   },
   {
+   "name": "Liam McNeeley",
+   "team": "CHO",
+   "games": 12,
+   "mpg": 7
+  },
+  {
    "name": "Tony Bradley",
    "team": "UTA",
    "games": 9,
    "mpg": 9.3
-  },
-  {
-   "name": "Liam McNeeley",
-   "team": "CHO",
-   "games": 11,
-   "mpg": 7.4
   },
   {
    "name": "Johni Broome",
@@ -249,8 +249,14 @@
   {
    "name": "Jae'Sean Tate",
    "team": "HOU",
-   "games": 18,
+   "games": 19,
    "mpg": 3.7
+  },
+  {
+   "name": "Colin Castleton",
+   "team": "ORL",
+   "games": 10,
+   "mpg": 5.7
   },
   {
    "name": "Lawson Lovering",
@@ -269,12 +275,6 @@
    "team": "ATL",
    "games": 5,
    "mpg": 11
-  },
-  {
-   "name": "Colin Castleton",
-   "team": "ORL",
-   "games": 9,
-   "mpg": 6
   },
   {
    "name": "Duop Reath",
@@ -303,8 +303,8 @@
   {
    "name": "Bronny James",
    "team": "LAL",
-   "games": 9,
-   "mpg": 3.7
+   "games": 10,
+   "mpg": 3.5
   },
   {
    "name": "John Tonje",
